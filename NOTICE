@@ -1,0 +1,10 @@
+dsh-purge-safe
+Copyright 2026 CallMeGuLab
+
+Source: https://github.com/CallMeGuLab/dsh-purge-safe
+Maintained by CallMeGuLab.
+
+This product is licensed under the Apache License, Version 2.0.
+Derivative works must retain this NOTICE and attribute the source repository.
+
+Bundled skills under skills/redteam/ originate from the dsh-purge upstream project (YuJunZhiXue/dsh-purge), retrieved via the mirror mmparko/dsh-purge.
