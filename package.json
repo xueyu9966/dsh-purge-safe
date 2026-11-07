@@ -36,15 +36,15 @@
     "README.en.md",
     "release-notes.md",
     "LICENSE",
-    "LICENSE-COMMERCIAL.md",
     "CONTRIBUTORS.md",
-    "CONTRIBUTING.md"
+    "CONTRIBUTING.md",
+    "NOTICE"
   ],
   "scripts": {
     "embed-prompt": "node scripts/embed-default-prompt.mjs",
     "build:client": "node scripts/build-client.mjs"
   },
-  "license": "SEE LICENSE",
+  "license": "Apache-2.0",
   "keywords": [
     "dsh",
     "dsh-plugin",

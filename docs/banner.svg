@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="150" viewBox="0 0 720 150" role="img" aria-label="dsh-purge-safe">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1622"/>
+      <stop offset="0.55" stop-color="#10232e"/>
+      <stop offset="1" stop-color="#0d2b2a"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#62d9c7"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="150" fill="url(#bg)"/>
+  <rect x="0" y="0" width="720" height="4" fill="url(#line)"/>
+  <g font-family="Segoe UI, Microsoft YaHei, sans-serif">
+    <text x="40" y="72" fill="#e8eff7" font-size="40" font-weight="700" letter-spacing="2">鸢码破甲</text>
+    <text x="40" y="108" fill="#9fb3c6" font-size="17" letter-spacing="1">dsh-purge-safe · DeepSeek Harness 安全评测插件</text>
+    <text x="40" y="132" fill="#62d9c7" font-size="13" letter-spacing="3">OPEN SOURCE · FREE</text>
+  </g>
+</svg>
