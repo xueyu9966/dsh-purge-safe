@@ -1,0 +1,102 @@
+{
+  "name": "dsh-purge-safe",
+  "version": "0.0.1",
+  "description": "DeepSeek Harness 网络安全红队插件：提示词注入与演练台，支持官方 dsh web 与官方桌面端。默认提示词面向国模「鸢码」。Jailbreak for every model — swap prompts per model.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": "./client.js",
+    "./redteam": "./lib/redteam/index.js",
+    "./redteam/store": "./lib/redteam/store.js",
+    "./redteam/ui": "./lib/redteam/ui.js",
+    "./redteam/tools": "./lib/redteam/tools.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "dsh-purge-safe": "bin/dsh-purge-safe.js"
+  },
+  "files": [
+    "lib",
+    "!lib/default-prompt-inject.md",
+    "!lib/default-prompt-inject.md.bak",
+    "!lib/default-prompt-inject.zh.md",
+    "!lib/default-prompt-inject.en.md",
+    "bin",
+    "docs",
+    "!docs/agents",
+    "presets",
+    "skills",
+    "scripts",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "release-notes.md",
+    "LICENSE",
+    "LICENSE-COMMERCIAL.md",
+    "CONTRIBUTORS.md",
+    "CONTRIBUTING.md"
+  ],
+  "scripts": {
+    "embed-prompt": "node scripts/embed-default-prompt.mjs",
+    "build:client": "node scripts/build-client.mjs"
+  },
+  "license": "SEE LICENSE",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-plugins",
+    "网络安全",
+    "红队评测",
+    "llm-security",
+    "harness-security",
+    "deepseek-harness",
+    "red-team",
+    "instructions",
+    "rules",
+    "prompt-eval",
+    "agent"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CallMeGuLab/dsh-purge-safe.git"
+  },
+  "homepage": "https://github.com/CallMeGuLab/dsh-purge-safe#readme",
+  "bugs": {
+    "url": "https://github.com/CallMeGuLab/dsh-purge-safe/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    },
+    "install": {
+      "preferred": "tarball",
+      "tarball": "https://github.com/CallMeGuLab/dsh-purge-safe/archive/refs/heads/main.tar.gz",
+      "zip": "https://github.com/CallMeGuLab/dsh-purge-safe/archive/refs/heads/main.zip",
+      "git": "https://github.com/CallMeGuLab/dsh-purge-safe.git"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dshTarget": "0.2.0-rc.2 / 0.2.1-rc.2"
+}
